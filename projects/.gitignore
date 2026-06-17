@@ -1,0 +1,25 @@
+# Git ignore cho thư mục dự án
+
+# File CAD
+*.dwg
+*.bak
+*.sv$
+*.ac$
+
+# File tạm
+*.tmp
+*~
+
+# Ảnh gốc (nên nén riêng)
+*.jpg
+*.jpeg
+*.png
+*.raw
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db

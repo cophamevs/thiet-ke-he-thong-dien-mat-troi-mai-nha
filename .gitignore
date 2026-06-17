@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# AutoCAD
+*.dwg
+*.bak
+*.sv$
+*.ac$
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+projects/*/01_khao-sat/anh-hien-truong/
+projects/*/03_vat-tu/datasheet/
+mcp/autocad-mcp/
+
+# Temp
+*.tmp
+*~
